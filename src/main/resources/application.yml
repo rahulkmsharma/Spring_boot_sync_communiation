@@ -1,0 +1,5 @@
+register-url : https://api.restful-api.dev/register
+login-url : https://api.restful-api.dev/login
+collections-url : https://api.restful-api.dev/collections
+
+API_KEY : 0c92a841-ea05-4923-bb88-68cf9c18c1bc
